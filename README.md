@@ -1,52 +1,64 @@
 # Hi, I'm Sandesh Naikwade 👋
 
-Computer Engineering undergraduate (8.88 CGPA) with a focus on backend engineering and full-stack development. I build scalable systems with Java, Spring Boot, and MySQL, and integrate AI/LLM capabilities into practical, production-style applications.
+### Aspiring AI/ML Engineer | Generative AI | Data Science | Python
 
-📍 Pune, Maharashtra, India
-📧 sandeshnaikwade0@gmail.com
-🔗 [LinkedIn](https://linkedin.com/in/sandesh-naikwade-89065924b) · [GitHub](https://github.com/sandeshsn70)
+🎓 B.E. Computer Engineering Student | 2027 Batch  
+📍 Pune, Maharashtra, India  
+💡 Passionate about building practical AI applications, intelligent automation, and data-driven solutions.
+
+I'm an aspiring AI/ML engineer with hands-on project experience in Python, Machine Learning, Generative AI, and multi-agent systems. I enjoy solving real-world problems by building practical applications and continuously learning new technologies.
+
+## 🚀 Featured Projects
+
+### 🤖 [Multi-Agent Research Assistant](https://github.com/sandeshsn70/multi-agent-research-assistant)
+- Built an AI-powered research workflow to automate web research and report generation.
+- Explores multi-agent collaboration using LangChain and LangGraph.
+- **Tech:** Python, LangChain, LangGraph, Groq API, Tavily API, Streamlit.
+
+### ⚡ [Smart City Energy Analytics](https://github.com/sandeshsn70/smart-city-energy-analytics)
+- Analyzes energy consumption data to support demand forecasting and data-driven decisions.
+- **Tech:** Python, Pandas, NumPy, Data Visualization, Machine Learning.
+
+### 🧠 [MindSense AI](https://github.com/sandeshsn70/mental-health-ai)
+- An NLP-based text classification application with explainability features.
+- **Tech:** Python, Scikit-learn, TF-IDF, Logistic Regression, Flask, React, SQLite.
+
+### 📊 [IBM Customer Churn Prediction](https://github.com/sandeshsn70/IBM-Customer-Churn-Prediction)
+- Machine learning project focused on predicting customer churn and presenting insights through a dashboard.
+- **Tech:** Python, Pandas, Scikit-learn, Random Forest, Flask.
+
+## 🛠️ Technical Skills
+
+- **Programming:** Python, Java, SQL
+- **Data Science:** Pandas, NumPy, Exploratory Data Analysis, Feature Engineering, Data Visualization
+- **Machine Learning:** Scikit-learn, Classification, Regression, Model Evaluation
+- **Generative AI:** LLMs, Prompt Engineering, LangChain, LangGraph, RAG Concepts, Multi-Agent Systems
+- **AI Tools & APIs:** Groq API, Tavily API
+- **Development:** Flask, Streamlit, REST APIs
+- **Databases:** MySQL, PostgreSQL, SQLite
+- **Tools:** Git, GitHub, Jupyter Notebook, Docker
+
+## 📜 Certifications
+
+- AWS Cloud Practitioner Essentials
+- Google Data Analytics Professional Certificate
+- Machine Learning Onramp — MathWorks
+
+## 🎯 Currently Focused On
+
+- Building practical Generative AI and AI agent applications
+- Strengthening Machine Learning and Data Science fundamentals
+- Improving Python, SQL, and problem-solving skills
+- Developing production-oriented AI projects
+
+## 📫 Connect With Me
+
+- **LinkedIn:** [Sandesh Naikwade](https://www.linkedin.com/in/sandesh-naikwade-89065924b/)
+- **GitHub:** [sandeshsn70](https://github.com/sandeshsn70/)
+- **Email:** [sandeshnaikwade0@gmail.com](mailto:sandeshnaikwade0@gmail.com)
 
 ---
 
-## About Me
+💼 **Open to AI/ML, Generative AI, Data Science, and Data Analytics internships and entry-level opportunities in Pune, hybrid, or remote.**
 
-- 🎓 B.E. in Computer Engineering (Honors in Data Science) at NMIET, Pune — Class of 2027
-- 💼 Java Full Stack Intern @ EduSkills Foundation — built and shipped RESTful services in Spring Boot
-- 📊 Data Science & Analytics Intern @ Altair (AICTE EduSkills) — predictive modeling with Python & Scikit-learn
-- 🧠 150+ Data Structures & Algorithms problems solved on LeetCode
-- 🗂️ Maintaining 15+ repositories spanning full-stack and AI-based applications
-
-## Featured Projects
-
-### 🔹 BidSynq — Reverse-Bidding Service Marketplace
-`Java` `Spring Boot` `React.js` `MySQL` `REST API` `RAG`
-A full-stack marketplace supporting real-time reverse bidding and dynamic provider evaluation. Includes an Explainable AI (XAI) TrustScore engine and a domain-specific RAG assistant for grounded platform policy guidance.
-
-### 🔹 AI Business Intelligence & Automated Reporting Platform
-`React.js` `Spring Boot` `SQL` `Gemini API` `MySQL`
-An AI-driven data extraction platform that parses enterprise reports into structured relational databases and generates analytical summaries, KPI alerts, and trend forecasts via LLM pipelines.
-
-### 🔹 Smart City Energy Analytics & Demand Forecasting
-`Python` `Flask` `JavaScript` `Chart.js`
-An end-to-end time-series prediction system forecasting hourly energy demand, with real-time model inference endpoints and an interactive visualization dashboard.
-
----
-
-## GitHub Stats
-
-![Sandesh's GitHub stats](https://github-readme-stats.vercel.app/api?username=sandeshsn70&show_icons=true&theme=default&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sandeshsn70&layout=compact&hide_border=true)
-
----
-
-## Certifications
-
-- Java Full Stack Internship Credential — EduSkills
-- AWS Cloud Practitioner Essentials — Amazon Web Services
-
----
-
-## Let's Connect
-
-I'm always open to discussing backend engineering, full-stack architecture, or AI-assisted development. Feel free to reach out via [LinkedIn](https://linkedin.com/in/sandesh-naikwade-89065924b) or email.
+*Always learning. Always building.* 🚀
